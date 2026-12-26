@@ -589,7 +589,7 @@ fbq('track','ViewContent',{content_name:'Ateliê Gelado - Método Tortas Geladas
     bump.textContent=!on?'✓ Doce e Lucro adicionado · R$ 17':'Adicionar por R$ 17';
     if(!on)showToast('Ótimo! No checkout, é só marcar o Doce e Lucro por R$ 17.');
   });
-  var LINKS={essencial:'#checkout-basico',completo:'#checkout-completo'};
+  var LINKS={essencial:'https://pay.kiwify.com.br/ztzQUDy',completo:'https://pay.kiwify.com.br/NjuQbld'};
   document.querySelectorAll('.checkout').forEach(function(btn){
     btn.addEventListener('click',function(){
       var k=/Básico/.test(btn.getAttribute('data-plan'))?'essencial':'completo';
