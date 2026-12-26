@@ -204,7 +204,20 @@ footer{padding:34px 0 10px;color:var(--muted);font-size:14px;text-align:center}
 .flip-page{position:absolute;inset:0;transform-origin:left center;transition:transform 1.1s cubic-bezier(.4,.1,.2,1);backface-visibility:hidden;border-radius:4px 14px 14px 4px;overflow:hidden;background:#fff}
 .flip-page img{width:100%;height:100%;object-fit:cover;display:block}
 .flip-page.flipped{transform:rotateY(-180deg)}
-.flip-hint{text-align:center;opacity:.8;font-size:.9rem}</style>
+.flip-hint{text-align:center;opacity:.8;font-size:.9rem}
+/* Planos — correção mobile 26/12 */
+.plans{grid-template-columns:minmax(0,1fr);gap:26px;max-width:560px;margin-inline:auto;align-items:stretch}
+.plan{padding:30px 24px 24px;overflow:hidden}
+.plan .badge{max-width:calc(100% - 24px);white-space:normal;text-align:center;line-height:1.25}
+.plan h3{font-size:34px}
+.plan .for{font-size:15.5px;line-height:1.45}
+.plan .price{font-size:42px}
+.plan .checks{gap:13px}
+.plan .checks li{font-size:15.5px;line-height:1.45;overflow-wrap:anywhere;hyphens:auto}
+.plan .btn{width:100%;min-height:58px;height:auto;border-radius:16px;padding:15px 18px;font-size:16.5px;line-height:1.25;white-space:normal}
+.red-strip{line-height:1.35;padding:11px 12px}
+@media(min-width:760px){.plans{grid-template-columns:1fr 1fr;max-width:880px;gap:20px}.plan{padding:30px 26px 26px}.plan li{font-size:15.5px}}
+</style>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -239,7 +252,7 @@ fbq('track','ViewContent',{content_name:'Ateliê Gelado - Método Tortas Geladas
       </div>
       <div class="trust">
         <span>📱 PDFs para consultar no celular</span>
-        <span>💳 Pix e cartão via Kiwify</span>
+        <span>💳 Pix e cartão via Hotmart</span>
         <span>🛡️ 7 dias de garantia</span>
       </div>
     </div>
@@ -463,10 +476,10 @@ fbq('track','ViewContent',{content_name:'Ateliê Gelado - Método Tortas Geladas
         <h3>Completo</h3>
         <p class="for">Para fazer, vender em vários formatos e ter produto o ano inteiro.</p>
         <div class="price">R$ 17,90
-          <small>pagamento único · Pix ou cartão via Kiwify</small></div>
+          <small>pagamento único · Pix ou cartão via Hotmart</small></div>
         <ul class="checks">
           <li>Tudo do Básico: Volumes 01, 02 e 03</li>
-          <li>Vol. 04 · Linha Leve — 20 receitas sem açúcar/proteicas/sem lactose</li>
+          <li>Vol. 04 · Linha Leve — 20 receitas leves</li>
           <li>Vol. 05 · Formatos que Vendem — potes, fatias, minis e copinhos</li>
           <li>Vol. 06 · Da Geladeira ao Pix — precificação e vendas</li>
           <li>Os 5 bônus: Bolo no Pote, Calendário de Ouro, Tortas Salgadas, Embalagem &amp; Mensagens e Adesivos</li>
@@ -477,7 +490,7 @@ fbq('track','ViewContent',{content_name:'Ateliê Gelado - Método Tortas Geladas
         <h3>Básico</h3>
         <p class="for">Para dominar as bases e montar um cardápio de respeito em casa.</p>
         <div class="red-strip">⚠ No Básico você NÃO recebe os bônus</div><div class="price">R$ 8,70
-          <small>pagamento único · Pix ou cartão via Kiwify</small></div>
+          <small>pagamento único · Pix ou cartão via Hotmart</small></div>
         <ul class="checks">
           <li>Vol. 01 · O Alicerce — bases firmes e 12 tortas de entrada</li>
           <li>Vol. 02 · Coleção Best-Sellers — 30 receitas</li>
@@ -494,7 +507,7 @@ fbq('track','ViewContent',{content_name:'Ateliê Gelado - Método Tortas Geladas
       </div>
       <button type="button" id="bumpBtn" aria-pressed="false">Adicionar por R$ 17</button>
     </div>
-    <p class="pay-note">🔒 Compra segura via Kiwify · Pix e cartão · acesso imediato após a confirmação do pagamento</p>
+    <p class="pay-note">🔒 Compra segura via Hotmart · Pix e cartão · acesso imediato após a confirmação do pagamento</p>
   </div>
 </section>
 
@@ -523,9 +536,9 @@ fbq('track','ViewContent',{content_name:'Ateliê Gelado - Método Tortas Geladas
       <details><summary>Tem opção para quem não come açúcar ou lactose?</summary>
         <div class="a">Tem: o Volume 04, Linha Leve, reúne 20 tortas sem açúcar adicionado, proteicas e sem lactose, com selos para você comunicar cada linha ao cliente — sem promessas de saúde, só o que a receita realmente é.</div></details>
       <details><summary>Como recebo o material?</summary>
-        <div class="a">O acesso é digital: você recebe os PDFs dos volumes e bônus para baixar e consultar no celular, dentro da cozinha, mesmo sem internet. A entrega é imediata após a confirmação do pagamento na Kiwify.</div></details>
+        <div class="a">O acesso é digital: você recebe os PDFs dos volumes e bônus para baixar e consultar no celular, dentro da cozinha, mesmo sem internet. A entrega é imediata após a confirmação do pagamento na Hotmart.</div></details>
       <details><summary>Quais são as formas de pagamento?</summary>
-        <div class="a">Pix e cartão de crédito, pelo checkout seguro da Kiwify. O acesso é liberado imediatamente após a confirmação do pagamento.</div></details>
+        <div class="a">Pix e cartão de crédito, pelo checkout seguro da Hotmart. O acesso é liberado imediatamente após a confirmação do pagamento.</div></details>
       <details><summary>E se eu não gostar?</summary>
         <div class="a">Você tem <strong>7 dias de garantia</strong> para pedir o reembolso pelo canal de suporte, sem burocracia.</div></details>
     </div>
